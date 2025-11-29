@@ -1,0 +1,17 @@
+#ColorFlipper{
+    height: 100vw;
+    width: 100vw;
+    display: flex;
+    justify-content:center;
+
+}
+
+button{
+    color: white;
+    background-color: black;
+    border-radius: 8px;
+    text-align: center;
+    height: 100px;
+    width: 150px;
+    justify-content: center;
+}
